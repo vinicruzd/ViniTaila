@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinícius Dias & Taila Pinheiro ❤️</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Corações flutuando -->
+  <div id="hearts"></div>
+
+  <!-- Tela de abertura -->
+  <div id="introScreen" class="intro-screen">
+    <div class="intro-card">
+      <p class="intro-mini">Uma pequena surpresa para você ✨</p>
+      <h1 class="intro-title">Nossa História ❤️</h1>
+      <p class="intro-text">
+        Preparei esse cantinho com carinho para guardar algumas das partes mais bonitas do nosso amor.
+      </p>
+
+      <button id="openExperienceBtn" class="btn btn-primary">
+        Abrir nossa história
+      </button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <p class="tag">Nosso cantinho na internet ✨</p>
+
+      <h1 class="title">
+        Vinicius <span>❤</span> Taila Pinheiro
+      </h1>
+
+      <p class="subtitle">
+        Uma pequena experiência feita para guardar o que existe de mais bonito entre nós.
+      </p>
+
+      <!-- Card do contador -->
+      <section class="counter-card">
+        <p class="counter-label">Estamos juntos há</p>
+
+        <div class="counter-grid">
+          <div class="counter-box">
+            <span id="years">00</span>
+            <small>anos</small>
+          </div>
+          <div class="counter-box">
+            <span id="months">00</span>
+            <small>meses</small>
+          </div>
+          <div class="counter-box">
+            <span id="days">00</span>
+            <small>dias</small>
+          </div>
+          <div class="counter-box">
+            <span id="hours">00</span>
+            <small>horas</small>
+          </div>
+          <div class="counter-box">
+            <span id="minutes">00</span>
+            <small>min</small>
+          </div>
+          <div class="counter-box">
+            <span id="seconds">00</span>
+            <small>seg</small>
+          </div>
+        </div>
+
+        <p id="counterText" class="counter-text">
+          Atualizando nosso tempo juntos...
+        </p>
+      </section>
+
+      <div class="hero-actions">
+        <button id="startBtn" class="btn btn-primary">Ver nossa história</button>
+        <button id="musicBtn" class="btn btn-secondary">▶ Tocar nossa música</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main class="container">
+
+    <!-- Carta -->
+    <section class="section reveal" id="carta">
+      <div class="section-head">
+        <p class="section-mini">Carta</p>
+        <h2>Para Taila Pinheiro ❤️</h2>
+      </div>
+
+      <div class="letter-card">
+        <p id="typedLetter"></p>
+      </div>
+    </section>
+
+    <!-- Motivos -->
+    <section class="section reveal">
+      <div class="section-head">
+        <p class="section-mini">Pequenas certezas</p>
+        <h2>Alguns motivos pelos quais eu te amo</h2>
+      </div>
+
+      <div class="reasons-grid">
+        <article class="reason-card">
+          <span class="reason-icon">💖</span>
+          <h3>Seu jeito</h3>
+          <p>Você transforma coisas simples em momentos que eu quero guardar pra sempre.</p>
+        </article>
+
+        <article class="reason-card">
+          <span class="reason-icon">✨</span>
+          <h3>Nossa conexão</h3>
+          <p>Com você, tudo parece mais leve, mais bonito e mais verdadeiro.</p>
+        </article>
+
+        <article class="reason-card">
+          <span class="reason-icon">🌷</span>
+          <h3>Sua presença</h3>
+          <p>Mesmo nos dias comuns, estar com você já faz tudo valer a pena.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="section reveal" id="galeria">
+      <div class="section-head">
+        <p class="section-mini">Memórias</p>
+        <h2>Nossos momentos favoritos</h2>
+      </div>
+
+      <div class="gallery">
+        <img src="fotos/foto1.jpg" class="gallery-item" data-full="fotos/foto1.jpg" alt="Foto 1 do casal" />
+        <img src="fotos/foto2.jpg" class="gallery-item" data-full="fotos/foto2.jpg" alt="Foto 2 do casal" />
+        <img src="fotos/foto3.jpg" class="gallery-item" data-full="fotos/foto3.jpg" alt="Foto 3 do casal" />
+        <img src="fotos/foto4.jpg" class="gallery-item" data-full="fotos/foto4.jpg" alt="Foto 4 do casal" />
+        <img src="fotos/foto5.jpg" class="gallery-item" data-full="fotos/foto5.jpg" alt="Foto 5 do casal" />
+      </div>
+    </section>
+
+    <!-- Slider -->
+    <section class="section reveal" id="sliderSection">
+      <div class="section-head">
+        <p class="section-mini">Destaques</p>
+        <h2>Uma retrospectiva dos nossos momentos</h2>
+      </div>
+
+      <div class="slider">
+        <div class="slides">
+          <img src="fotos/foto1.jpg" class="slide active" alt="Slide 1" />
+          <img src="fotos/foto2.jpg" class="slide" alt="Slide 2" />
+          <img src="fotos/foto3.jpg" class="slide" alt="Slide 3" />
+          <img src="fotos/foto4.jpg" class="slide" alt="Slide 4" />
+          <img src="fotos/foto5.jpg" class="slide" alt="Slide 5" />
+        </div>
+
+        <div class="slider-controls">
+          <button id="prevSlide" class="slider-btn">⟨</button>
+          <button id="nextSlide" class="slider-btn">⟩</button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section reveal" id="timeline">
+      <div class="section-head">
+        <p class="section-mini">Retrospectiva</p>
+        <h2>Nossa linha do tempo</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">19/09/2025</span>
+            <h3>O começo de tudo</h3>
+            <p>O dia em que a nossa história começou.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Nosso primeiro momento especial</span>
+            <h3>Uma memória inesquecível</h3>
+            <p>Um daqueles momentos que a gente revive com sorriso no rosto.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Mais um capítulo</span>
+            <h3>Construindo nossa história</h3>
+            <p>Cada fase nossa merece ser lembrada com carinho.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Hoje</span>
+            <h3>E a história continua</h3>
+            <p>O melhor é saber que ainda temos muito para viver juntos.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Surpresa final -->
+    <section class="section reveal" id="surpresaFinal">
+      <div class="surprise-card">
+        <p class="section-mini">Última surpresa</p>
+        <h2>Tem mais uma coisinha pra você...</h2>
+        <p class="surprise-text">
+          Porque uma página não seria suficiente para dizer o quanto você é importante para mim.
+        </p>
+
+        <button id="surpriseBtn" class="btn btn-primary">
+          Abrir minha última surpresa
+        </button>
+
+        <div id="hiddenMessage" class="hidden-message">
+          <p>
+            Se eu pudesse te dar qualquer presente, ainda assim escolheria te dar tempo, memórias e tudo que ainda vamos viver juntos. ❤️
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final -->
+    <section class="section reveal">
+      <div class="final-card">
+        <p class="final-mini">Se eu pudesse resumir tudo:</p>
+        <h2>Te escolheria de novo, em cada versão da vida. ❤️</h2>
+        <p class="final-text">
+          Obrigado por ser uma das partes mais bonitas da minha história.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <button id="closeModal" class="close-modal">✕</button>
+    <img id="modalImg" src="" alt="Imagem ampliada" />
+  </div>
+
+  <!-- Música -->
+  <audio id="bgMusic" loop>
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
