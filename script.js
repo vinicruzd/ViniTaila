@@ -25,15 +25,27 @@ const startDate = new Date(2025, 8, 19, 0, 0, 0);
   Depois você pode editar isso do jeito que quiser.
 */
 const loveLetterText = `
-Taila Pinheiro,
 
-Preparei essa página como um pequeno presente, para guardar um pouco da beleza da nossa história.
+Meu amor,   
 
-Desde 19/09/2025, cada momento ao seu lado passou a ter um significado ainda mais especial para mim.
+acredito que essa carta e esse presente são pouco para demontrar o quanto eu te amo, mas vai passar 
+um pouco do que sinto por você.
 
-Essa é só uma forma simples de te lembrar o quanto você é importante, o quanto a sua presença faz diferença, e o quanto eu sou feliz por ter você comigo.
 
-Te amo. ❤️
+A nossa historia não começou no dia 19 de setembro e muito menos no dia 15 de março de 2025, 
+quando a gente conversou pela primeira vez.
+
+A nossa historia já está escrita por Deus quando saímos da maternidade.
+
+Ele decidiu que fomos feitos um para o outro e preparou uma linda historia pra gente.
+
+Esse será o nosso primeiro dia dos namorados, mas espero que seja o primeiro de muitos.
+
+Por muito tempo eu orei por uma pessoa que fosse do jeito que você é, e nesse dia a gente pode comemorar nossa companhia.
+
+Eu não vejo mais minha vida sem você nunca pensei que iria amar alguém como eu amo você. Eu quero ficar com você pra sempre.
+
+Te amo muito meu amor, feliz dia dos namorados! ❤️
 `;
 
 /* =========================================
@@ -138,7 +150,10 @@ function updateCounter() {
   secondsEl.textContent = pad(duration.seconds);
 
   counterTextEl.textContent =
-    `${duration.years} anos, ${duration.months} meses, ${duration.days} dias, ` +
+    //`${duration.years} anos, ${duration.months} meses, ${duration.days} dias, ` +
+    //`${duration.hours} horas, ${duration.minutes} minutos e ${duration.seconds} segundos ao seu lado.`;
+
+     ` ${duration.months} meses, ${duration.days} dias, ` +
     `${duration.hours} horas, ${duration.minutes} minutos e ${duration.seconds} segundos ao seu lado.`;
 }
 
