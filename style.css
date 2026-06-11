@@ -1,9 +1,15 @@
+/* =========================================
+   RESET
+   ========================================= */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* =========================================
+   VARIÁVEIS
+   ========================================= */
 :root {
   --bg: #fff8fb;
   --bg-soft: #ffeef4;
@@ -24,6 +30,9 @@ html {
   scroll-behavior: smooth;
 }
 
+/* =========================================
+   BODY
+   ========================================= */
 body {
   font-family: "Segoe UI", Arial, sans-serif;
   background:
@@ -35,6 +44,7 @@ body {
   position: relative;
 }
 
+/* brilho suave de fundo */
 body::before,
 body::after {
   content: "";
@@ -60,6 +70,9 @@ body::after {
   background: rgba(255, 180, 210, 0.4);
 }
 
+/* =========================================
+   CORAÇÕES
+   ========================================= */
 #hearts {
   position: fixed;
   inset: 0;
@@ -89,11 +102,17 @@ body::after {
   }
 }
 
-/* Intro */
+/* =========================================
+   TELA DE ABERTURA
+   ========================================= */
 .intro-screen {
   position: fixed;
   inset: 0;
-  background: linear-gradient(180deg, rgba(255,245,249,0.98), rgba(255,235,242,0.98));
+  background: linear-gradient(
+    180deg,
+    rgba(255, 245, 249, 0.98),
+    rgba(255, 235, 242, 0.98)
+  );
   display: flex;
   align-items: center;
   justify-content: center;
@@ -109,7 +128,7 @@ body::after {
 
 .intro-card {
   width: min(100%, 620px);
-  background: rgba(255,255,255,0.86);
+  background: rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(14px);
   border: 1px solid rgba(255, 92, 138, 0.16);
   border-radius: 30px;
@@ -139,7 +158,9 @@ body::after {
   font-size: 1.02rem;
 }
 
-/* Hero */
+/* =========================================
+   HERO
+   ========================================= */
 .hero {
   min-height: 100vh;
   position: relative;
@@ -153,7 +174,7 @@ body::after {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.25)),
+    linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.25)),
     url("fotos/capa.jpg") center/cover no-repeat;
   opacity: 0.25;
   filter: saturate(1.1);
@@ -171,7 +192,7 @@ body::after {
   display: inline-block;
   padding: 10px 16px;
   border-radius: 999px;
-  background: rgba(255,255,255,0.85);
+  background: rgba(255, 255, 255, 0.85);
   color: var(--pink-3);
   font-weight: 700;
   font-size: 14px;
@@ -197,9 +218,11 @@ body::after {
   color: var(--text-soft);
 }
 
-/* Contador */
+/* =========================================
+   CONTADOR
+   ========================================= */
 .counter-card {
-  background: rgba(255,255,255,0.78);
+  background: rgba(255, 255, 255, 0.78);
   backdrop-filter: blur(14px);
   border: 1px solid rgba(255, 92, 138, 0.12);
   border-radius: var(--radius-xl);
@@ -245,7 +268,9 @@ body::after {
   line-height: 1.6;
 }
 
-/* Botões */
+/* =========================================
+   BOTÕES
+   ========================================= */
 .hero-actions {
   display: flex;
   justify-content: center;
@@ -274,13 +299,15 @@ body::after {
 }
 
 .btn-secondary {
-  background: rgba(255,255,255,0.88);
+  background: rgba(255, 255, 255, 0.88);
   color: var(--pink-3);
   border: 1px solid rgba(255, 92, 138, 0.18);
   box-shadow: var(--shadow);
 }
 
-/* Conteúdo */
+/* =========================================
+   CONTEÚDO
+   ========================================= */
 .container {
   width: min(100%, var(--container));
   margin: 0 auto;
@@ -309,13 +336,20 @@ body::after {
 
 .section-head h2 {
   font-size: clamp(1.8rem, 3vw, 2.9rem);
+  line-height: 1.2;
 }
 
-/* Carta */
+/* =========================================
+   CARTA
+   ========================================= */
 .letter-card {
   max-width: 860px;
   margin: 0 auto;
-  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,247,250,0.95));
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.95),
+    rgba(255, 247, 250, 0.95)
+  );
   border-radius: var(--radius-xl);
   border: 1px solid rgba(255, 92, 138, 0.12);
   box-shadow: var(--shadow);
@@ -324,9 +358,13 @@ body::after {
   color: var(--text-soft);
   font-size: 1.06rem;
   min-height: 220px;
+  position: relative;
+  overflow: hidden;
 }
 
-/* Motivos */
+/* =========================================
+   MOTIVOS
+   ========================================= */
 .reasons-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -334,7 +372,7 @@ body::after {
 }
 
 .reason-card {
-  background: rgba(255,255,255,0.92);
+  background: rgba(255, 255, 255, 0.92);
   border: 1px solid rgba(255, 92, 138, 0.12);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
@@ -359,29 +397,9 @@ body::after {
   line-height: 1.7;
 }
 
-/* Brilho premium */
-.reason-card::before,
-.timeline-card::before,
-.letter-card::before,
-.final-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -120%;
-  width: 80%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
-  transition: left 0.8s ease;
-}
-
-.reason-card:hover::before,
-.timeline-card:hover::before,
-.letter-card:hover::before,
-.final-card:hover::before {
-  left: 140%;
-}
-
-/* Galeria */
+/* =========================================
+   GALERIA
+   ========================================= */
 .gallery {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -393,7 +411,7 @@ body::after {
   height: 280px;
   object-fit: cover;
   border-radius: 22px;
-  box-shadow: 0 18px 34px rgba(0,0,0,0.12);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.12);
   cursor: pointer;
   transition: 0.25s ease;
 }
@@ -408,7 +426,9 @@ body::after {
 .gallery-item:nth-child(4) { grid-column: span 4; }
 .gallery-item:nth-child(5) { grid-column: span 4; }
 
-/* Slider */
+/* =========================================
+   SLIDER
+   ========================================= */
 .slider {
   position: relative;
   max-width: 940px;
@@ -416,7 +436,7 @@ body::after {
   border-radius: 28px;
   overflow: hidden;
   box-shadow: 0 22px 46px rgba(0, 0, 0, 0.14);
-  background: rgba(255,255,255,0.72);
+  background: rgba(255, 255, 255, 0.72);
   border: 1px solid rgba(255, 92, 138, 0.12);
 }
 
@@ -455,11 +475,11 @@ body::after {
   height: 48px;
   border: none;
   border-radius: 50%;
-  background: rgba(255,255,255,0.88);
+  background: rgba(255, 255, 255, 0.88);
   color: var(--pink-3);
   font-size: 1.2rem;
   cursor: pointer;
-  box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
   transition: 0.25s ease;
 }
 
@@ -482,7 +502,7 @@ body::after {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: rgba(255,255,255,0.6);
+  background: rgba(255, 255, 255, 0.6);
   cursor: pointer;
   transition: 0.25s ease;
   border: none;
@@ -494,75 +514,70 @@ body::after {
   background: white;
 }
 
-/* Timeline */
-.timeline {
-  max-width: 860px;
-  margin: 0 auto;
+/* =========================================
+   CAPÍTULOS (SUBSTITUI A TIMELINE)
+   ========================================= */
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.chapter-card {
   position: relative;
-  padding-left: 28px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 92, 138, 0.12);
+  border-radius: 24px;
+  box-shadow: 0 20px 45px rgba(255, 92, 138, 0.16);
+  padding: 28px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 9px;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  border-radius: 999px;
-  background: linear-gradient(180deg, #ffbdd0, #ff5c8a);
+.chapter-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 52px rgba(255, 92, 138, 0.22);
 }
 
-.timeline-item {
-  position: relative;
-  padding-left: 24px;
-  margin-bottom: 24px;
-}
-
-.timeline-dot {
-  position: absolute;
-  left: -8px;
-  top: 18px;
-  width: 18px;
-  height: 18px;
+.chapter-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
-  box-shadow: 0 0 0 6px rgba(255, 92, 138, 0.12);
-}
-
-.timeline-card {
-  background: rgba(255,255,255,0.94);
-  border-radius: var(--radius-lg);
-  border: 1px solid rgba(255, 92, 138, 0.12);
-  box-shadow: var(--shadow);
-  padding: 22px;
-  position: relative;
-  overflow: hidden;
-}
-
-.timeline-date {
-  display: inline-block;
-  margin-bottom: 10px;
-  color: var(--pink-2);
+  color: white;
   font-weight: 800;
-  font-size: 0.88rem;
+  font-size: 1rem;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 20px rgba(255, 92, 138, 0.22);
 }
 
-.timeline-card h3 {
-  margin-bottom: 8px;
+.chapter-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+  color: var(--text);
 }
 
-.timeline-card p {
+.chapter-card p {
   color: var(--text-soft);
-  line-height: 1.7;
+  line-height: 1.8;
+  font-size: 1rem;
 }
 
-/* Surpresa */
+/* =========================================
+   SURPRESA
+   ========================================= */
 .surprise-card {
   max-width: 840px;
   margin: 0 auto;
   text-align: center;
-  background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,243,247,0.98));
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.95),
+    rgba(255, 243, 247, 0.98)
+  );
   border: 1px solid rgba(255, 92, 138, 0.12);
   box-shadow: 0 20px 45px rgba(255, 92, 138, 0.16);
   border-radius: 30px;
@@ -578,7 +593,7 @@ body::after {
 
 .hidden-message {
   margin-top: 24px;
-  background: rgba(255,255,255,0.72);
+  background: rgba(255, 255, 255, 0.72);
   border: 1px solid rgba(255, 92, 138, 0.12);
   border-radius: 20px;
   padding: 22px;
@@ -596,10 +611,16 @@ body::after {
   pointer-events: auto;
 }
 
-/* Final */
+/* =========================================
+   BLOCO FINAL
+   ========================================= */
 .final-card {
   text-align: center;
-  background: linear-gradient(135deg, rgba(255,255,255,0.96), rgba(255,241,246,0.98));
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(255, 241, 246, 0.98)
+  );
   border-radius: 30px;
   border: 1px solid rgba(255, 92, 138, 0.12);
   box-shadow: var(--shadow);
@@ -625,7 +646,38 @@ body::after {
   line-height: 1.7;
 }
 
-/* Modal */
+/* =========================================
+   BRILHO PREMIUM EM CARDS
+   ========================================= */
+.reason-card::before,
+.letter-card::before,
+.final-card::before,
+.chapter-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 80%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transition: left 0.8s ease;
+}
+
+.reason-card:hover::before,
+.letter-card:hover::before,
+.final-card:hover::before,
+.chapter-card:hover::before {
+  left: 140%;
+}
+
+/* =========================================
+   MODAL
+   ========================================= */
 .modal {
   position: fixed;
   inset: 0;
@@ -645,7 +697,7 @@ body::after {
   max-width: min(100%, 980px);
   max-height: 85vh;
   border-radius: 24px;
-  box-shadow: 0 26px 48px rgba(0,0,0,0.28);
+  box-shadow: 0 26px 48px rgba(0, 0, 0, 0.28);
 }
 
 .close-modal {
@@ -656,14 +708,16 @@ body::after {
   height: 46px;
   border-radius: 50%;
   border: none;
-  background: rgba(255,255,255,0.92);
+  background: rgba(255, 255, 255, 0.92);
   color: var(--pink-3);
   font-size: 1.2rem;
   font-weight: 800;
   cursor: pointer;
 }
 
-/* Reveal */
+/* =========================================
+   REVEAL
+   ========================================= */
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -675,13 +729,19 @@ body::after {
   transform: translateY(0);
 }
 
-/* Responsivo */
+/* =========================================
+   RESPONSIVO
+   ========================================= */
 @media (max-width: 920px) {
   .counter-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 
   .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chapters-grid {
     grid-template-columns: 1fr;
   }
 
@@ -723,7 +783,9 @@ body::after {
   }
 
   .letter-card,
-  .final-card {
+  .final-card,
+  .chapter-card,
+  .surprise-card {
     padding: 24px 18px;
   }
 
